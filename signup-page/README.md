@@ -1,1 +1,5 @@
-# Signup Page\n\nSignup Feature coming soon” + “data requirements...
+# Signup Page
+
+Feature coming soon
+
+data requirements: email, firstName, lastName, profilePic
